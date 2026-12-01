@@ -1,0 +1,97 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1600"
+     height="1000"
+     viewBox="0 0 1600 1000">
+
+    <defs>
+
+        <linearGradient id="base"
+                        x1="0"
+                        y1="0"
+                        x2="0.8"
+                        y2="1">
+
+            <stop offset="0" stop-color="#e8c99d"/>
+
+            <stop offset=".45" stop-color="#d5ad7d"/>
+
+            <stop offset="1" stop-color="#bd8d59"/>
+
+        </linearGradient>
+
+        <filter id="wood-grain">
+
+            <feTurbulence
+                type="fractalNoise"
+                baseFrequency=".004 .22"
+                numOctaves="4"
+                seed="12"
+                stitchTiles="stitch"
+                result="noise"/>
+
+            <feColorMatrix
+                in="noise"
+                type="matrix"
+                values="
+                    0 0 0 0 .31
+                    0 0 0 0 .17
+                    0 0 0 0 .07
+                    1 0 0 0 -.23"/>
+
+        </filter>
+
+        <filter id="fine-grain">
+
+            <feTurbulence
+                type="fractalNoise"
+                baseFrequency=".015 .65"
+                numOctaves="3"
+                seed="29"
+                stitchTiles="stitch"/>
+
+            <feColorMatrix
+                type="saturate"
+                values="0"/>
+
+        </filter>
+
+        <filter id="large-grain">
+
+            <feTurbulence
+                type="fractalNoise"
+                baseFrequency=".002 .028"
+                numOctaves="3"
+                seed="8"
+                stitchTiles="stitch"/>
+
+            <feColorMatrix
+                type="saturate"
+                values="0"/>
+
+        </filter>
+
+    </defs>
+
+    <rect width="1600"
+          height="1000"
+          fill="url(#base)"/>
+
+    <rect width="1600"
+          height="1000"
+          filter="url(#large-grain)"
+          opacity=".12"
+          style="mix-blend-mode:multiply"/>
+
+    <rect width="1600"
+          height="1000"
+          filter="url(#wood-grain)"
+          opacity=".5"/>
+
+    <rect width="1600"
+          height="1000"
+          filter="url(#fine-grain)"
+          opacity=".12"
+          style="mix-blend-mode:soft-light"/>
+
+</svg>

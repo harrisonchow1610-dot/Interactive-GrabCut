@@ -1,0 +1,81 @@
+
+:root {
+    /* 原木色系 */
+    --wood-light: #e8bd8c;
+    --wood-medium: #c99a65;
+    --wood-dark: #704323;
+    --wood-edge: #956035;
+
+    /* 皮革材质 */
+    --leather-light: #b77c50;
+    --leather-base: #9a6039;
+    --leather-dark: #63391f;
+    --leather-stitch: #dfb98e;
+
+    /* 纸张与帆布 */
+    --paper: #fff6e7;
+    --paper-dark: #ead5b8;
+    --linen: #f5e6cf;
+    --panel: #f8ead6;
+
+    /* 黄铜配件 */
+    --brass-light: #e8cb87;
+    --brass-base: #c39b50;
+    --brass-dark: #80602d;
+
+    /* 文本 */
+    --text-primary: #503019;
+    --text-secondary: #896b51;
+    --text-muted: #ad947b;
+
+    /* 功能颜色 */
+    --foreground: #56833b;
+    --foreground-light: #dce8c5;
+
+    --background: #b84939;
+    --background-light: #f3d4cb;
+
+    --success: #56833b;
+    --danger: #b84939;
+
+    /* 尺寸 */
+    --header-height: 72px;
+    --status-height: 42px;
+
+    --pouch-collapsed-width: 72px;
+    --pouch-expanded-width: clamp(240px, 19vw, 280px);
+
+    --sidebar-width: 340px;
+
+    /* 圆角 */
+    --radius-small: 8px;
+    --radius-medium: 14px;
+    --radius-large: 22px;
+
+    /* 阴影 */
+    --shadow-small:
+        0 2px 5px rgba(75, 39, 16, 0.15);
+
+    --shadow-medium:
+        0 6px 18px rgba(75, 39, 16, 0.20);
+
+    --shadow-deep:
+        0 12px 30px rgba(75, 39, 16, 0.28);
+
+    /* 动画 */
+    --transition-fast: 220ms ease;
+
+    /* 照片抽取与纸袋动作：慢启动、平稳停止 */
+    --photo-hover-duration: 850ms;
+    --photo-hover-delay: 120ms;
+    --photo-return-duration: 650ms;
+    --photo-flight-duration: 1100ms;
+    --pocket-slide-duration: 950ms;
+    --ease-natural: cubic-bezier(0.3, 0, 0.2, 1);
+
+    --transition-normal:
+        500ms cubic-bezier(0.3, 0, 0.2, 1);
+
+    --transition-smooth:
+        850ms cubic-bezier(0.3, 0, 0.2, 1);
+}
